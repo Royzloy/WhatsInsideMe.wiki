@@ -18,11 +18,6 @@
 - **Print** directly from the program.
 - **Two languages are supported**: English and Russian (switchable in settings).
 - **The settings are saved** in the file `config.json` in the program folder.
-
-## Screenshots
-
-![alt](url)
-
 ## Why is this necessary?
 
 - Find out the characteristics of your PC without installing heavy utilities.
