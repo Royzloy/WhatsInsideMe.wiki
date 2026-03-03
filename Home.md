@@ -1,5 +1,5 @@
-# # ## ### # # # # # # Welcome to the WhatsInsideMe wiki!
-# # ## ### # # # # # # # WhatsInsideMe
+ ###Welcome to the WhatsInsideMe wiki!
+### WhatsInsideMe
 
 **WhatsInsideMe** is a simple and convenient program for collecting detailed information about your computer. It shows data about the processor, RAM, disks, network, graphics card, monitors, audio devices, and battery in a stylish pseudo-graphic design.
 
